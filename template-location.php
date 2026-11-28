@@ -33,23 +33,31 @@ get_header();
 		endwhile; // End of the loop.
 		?>
 
-		<?php
-			$location_name = get_field('location_name');
-			$location_desc = get_field('location_desc');
-			$location_url = get_field('location_url');
-			echo '<div class="nycsl-location">';
-			if( $location_name ){
-				echo '<h3>Location:</h3>';
-				echo '<div>' . esc_html($location_name) . '</div>';
-			}
-			if( $location_desc ){
-				echo '<div class="description">' . wp_kses_post($location_desc) . '</div>';
-			}
-			if( $location_url ){
-			    echo '<div class="google-map">' . $location_url . '</div>';
-			}
-			echo '</div>';
-		?>
+		<div class='nycsl-contain'>
+
+			<div class='nycsl-constrain'>
+
+				<?php
+					$location_name = get_field('location_name');
+					$location_desc = get_field('location_desc');
+					$location_url = get_field('location_url');
+					echo '<div class="nycsl-location">';
+					if( $location_name ){
+						echo '<h3>Location:</h3>';
+						echo '<div>' . esc_html($location_name) . '</div>';
+					}
+					if( $location_desc ){
+						echo '<div class="description">' . wp_kses_post($location_desc) . '</div>';
+					}
+					if( $location_url ){
+					    echo '<div class="google-map">' . $location_url . '</div>';
+					}
+					echo '</div>';
+				?>
+
+			</div>
+
+		</div>
 
 	</main><!-- #main -->
 
