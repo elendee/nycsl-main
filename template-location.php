@@ -25,12 +25,7 @@ get_header();
 				echo '<div class="description">' . wp_kses_post($location_desc) . '</div>';
 			}
 			if( $location_url ){
-				echo '<div class="google-map"><a target="_blank" rel="noopener" href="' . esc_url($location_url) . '">View on Google Maps</a></div>';
-			    echo '
-			    <div class="google-map">
-			    	<iframe src="' . esc_url($location_url) . '" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-			    	</iframe>
-			    </div>';
+			    echo '<div class="google-map">' . $location_url . '</div>';
 			}
 			echo '</div>';
 		?>
