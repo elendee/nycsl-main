@@ -130,6 +130,17 @@ body.single-product #primary{
     max-width: 220px;
 }
 
+.nycsl-contain{
+	text-align: center;
+	width: 100%;
+}
+.nycsl-constrain{
+	text-align: left;
+	display: inline-block;
+	width: 100%;
+	max-width: 1000px;
+}
+
 @media screen and (max-width: 800px){
     #secondary,
     #primary{
